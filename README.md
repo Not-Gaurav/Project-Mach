@@ -1,3 +1,4 @@
+<img width="1440" height="810" alt="bank" src="https://github.com/user-attachments/assets/6178e89e-410d-4050-bd5f-1facc3b8f1d3" />
 # F-22A Raptor · Geiranger
 
 **A 100% vibe-coded, single-player aerial combat game built with Three.js, WebGL and JavaScript.** Fly through Norway’s Geirangerfjord, pick one of 36 AI pilots and challenge them to a duel. The first hit decides it.
@@ -48,7 +49,7 @@ Captured from the WebGL build at **1440 × 810**. Select any frame to open the f
 | Aircraft inspection | Glass cockpit |
 | --- | --- |
 | <img width="1440" height="810" alt="cockpit" src="https://github.com/user-attachments/assets/0a1d9310-a9ee-4d92-a1a0-045c6a4cdfbb" />
- |
+|![Uploading bank.jpg…]()
 | Drag the aircraft on the start screen to inspect it from different angles. | The center map tracks nearby aircraft while the side screens show flight and engine data. |
 
 | Target lock | Missile launch |
