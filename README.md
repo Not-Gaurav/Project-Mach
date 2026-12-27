@@ -49,7 +49,7 @@ Captured from the WebGL build at **1440 × 810**. Select any frame to open the f
 | Aircraft inspection | Glass cockpit |
 | --- | --- |
 | <img width="1440" height="810" alt="cockpit" src="https://github.com/user-attachments/assets/0a1d9310-a9ee-4d92-a1a0-045c6a4cdfbb" />
-|![Uploading bank.jpg…]()
+| <img width="1440" height="810" alt="bank" src="https://github.com/user-attachments/assets/92a752a5-6ccc-4709-bbc6-b603b9ee1e36" />
 | Drag the aircraft on the start screen to inspect it from different angles. | The center map tracks nearby aircraft while the side screens show flight and engine data. |
 
 | Target lock | Missile launch |
