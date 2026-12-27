@@ -2,7 +2,8 @@
 
 **A 100% vibe-coded, single-player aerial combat game built with Three.js, WebGL and JavaScript.** Fly through Norway’s Geirangerfjord, pick one of 36 AI pilots and challenge them to a duel. The first hit decides it.
 
-[![F-22A in chase view with both afterburners lit over Geirangerfjord](docs/screenshots/afterburner.jpg)](docs/screenshots/afterburner.jpg)
+<img width="1440" height="810" alt="afterburner" src="https://github.com/user-attachments/assets/606a4d29-1ec9-4a15-b407-d5a7771590ea" />
+
 
 [Quick start](#quick-start) · [First duel](#your-first-duel) · [Screenshots](#screenshots) · [Controls](#controls) · [AI pilots](#how-the-ai-pilots-fly) · [Under the hood](#under-the-hood) · [Credits](#credits)
 
@@ -46,22 +47,26 @@ Captured from the WebGL build at **1440 × 810**. Select any frame to open the f
 
 | Aircraft inspection | Glass cockpit |
 | --- | --- |
-| [![F-22A inspection view above the fjord on the launch screen](docs/screenshots/hangar.jpg)](docs/screenshots/hangar.jpg) | [![Cockpit with flight instruments, moving map and engine displays](docs/screenshots/cockpit.jpg)](docs/screenshots/cockpit.jpg) |
+| <img width="1440" height="810" alt="cockpit" src="https://github.com/user-attachments/assets/0a1d9310-a9ee-4d92-a1a0-045c6a4cdfbb" />
+ |
 | Drag the aircraft on the start screen to inspect it from different angles. | The center map tracks nearby aircraft while the side screens show flight and engine data. |
 
 | Target lock | Missile launch |
 | --- | --- |
-| [![Cockpit HUD showing a completed lock on a duel opponent](docs/screenshots/lock.jpg)](docs/screenshots/lock.jpg) | [![Chase camera following a guided missile launch](docs/screenshots/missile.jpg)](docs/screenshots/missile.jpg) |
+| <img width="1440" height="810" alt="lock" src="https://github.com/user-attachments/assets/6d1f8f79-01c8-4137-8c61-e0375682a804" />
+ |
 | The sight marks the selected opponent and signals when a missile is ready. | Switch cameras during a duel to watch the missile leave the aircraft. |
 
 | Banked turn | Flare burst |
 | --- | --- |
-| [![A banked F-22A with the fjord horizon tilted behind it](docs/screenshots/bank.jpg)](docs/screenshots/bank.jpg) | [![Bright infrared decoys separating from the aircraft](docs/screenshots/flares.jpg)](docs/screenshots/flares.jpg) |
+| <img width="1440" height="810" alt="flares" src="https://github.com/user-attachments/assets/6d6061f1-63b1-4571-bce1-d3a6b0ac53d6" />
+
 | Hide the HUD to see how the horizon moves through a turn. | A staggered release sends burning decoys outward from both sides. |
 
 ### Looking back
 
-[![Rear-view camera looking back at the Raptor and its flight path](docs/screenshots/rear.jpg)](docs/screenshots/rear.jpg)
+<img width="1440" height="810" alt="rear" src="https://github.com/user-attachments/assets/7d293823-ae4e-43d3-856d-41e7f8486d79" />
+
 
 Hold **B** to look back along your flight path. Release it to return to the previous camera.
 
